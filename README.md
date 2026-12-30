@@ -17,24 +17,32 @@ Je m'appelle **Abdoulaye Ridwan**, étudiant en **Licence 3 de Géographie** à 
 
 Devenir **développeur full-stack orienté product engineering et data/IA**, et **géographe**. Un géographe doit maîtriser les notions de cartographie, c'est pourquoi j'apprends ces bases.
 
-## Jour 1
-
-- Latitude et longitude.
-- Coordonnées de 5 villes du Togo.
-
-## Jour 2
-
-- Installation de QGIS.
-- Affichage des 5 villes sur un fond OpenStreetMap.
-
-## Jour 3
-
-- Affichage des noms des villes et amélioration des points.
-- Mise en page : titre, légende, flèche du nord et sources.
+## Ma carte
 
 ![Carte des principales villes du Togo](carte-villes.png)
 
 _Fond de carte : © les contributeurs d'OpenStreetMap._
+
+## Progression
+
+### Jour 1
+
+- Latitude et longitude.
+- Coordonnées de 5 villes du Togo.
+
+### Jour 2
+
+- Installation de QGIS.
+- Affichage des 5 villes sur un fond OpenStreetMap.
+
+### Jour 3
+
+- Affichage des noms des villes et amélioration des points.
+- Mise en page : titre, légende, flèche du nord, barre d'échelle et sources.
+
+### Prochaine étape
+
+- Ajouter les limites des régions du Togo, avec une couleur par région.
 
 ## Fichiers
 
