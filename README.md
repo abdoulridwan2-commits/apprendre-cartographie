@@ -27,7 +27,12 @@ Devenir **développeur full-stack orienté product engineering et data/IA**, et 
 - Installation de QGIS.
 - Affichage des 5 villes sur un fond OpenStreetMap.
 
-![Carte des 5 villes du Togo](carte-villes.png)
+## Jour 3
+
+- Affichage des noms des villes et amélioration des points.
+- Mise en page : titre, légende, flèche du nord et sources.
+
+![Carte des principales villes du Togo](carte-villes.png)
 
 _Fond de carte : © les contributeurs d'OpenStreetMap._
 
